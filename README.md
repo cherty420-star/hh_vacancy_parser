@@ -65,3 +65,4 @@ pytest --cov=src --cov-report=html
  Покрытие тестами >70%
  Соответствие принципам SOLID
 
+echo "" >> README.md
