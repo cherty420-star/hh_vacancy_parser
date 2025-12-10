@@ -1,0 +1,502 @@
+[
+  {
+    "title": "Инженер по тестированию",
+    "url": "https://hh.ru/vacancy/128612796",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Знание TypeScript, опыт работы с Playwright (знание <highlighttext>Python</highlighttext> будет плюсом). Знание свойств качественных требований и техники тестирования требований. ",
+    "requirements": "...планированием задач по обеспечению качества на своем продукте. Анализом требований и участием в их разработке на ряду с <highlighttext>разработчиками</highlighttext>/аналитиками.",
+    "id": "128612796"
+  },
+  {
+    "title": "Инженер по тестированию",
+    "url": "https://hh.ru/vacancy/128572653",
+    "salary_from": 90000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Опыт в области тестирования UX/UI. Навыки автоматизации тестирования (на любом языке, e.g., <highlighttext>Python</highlighttext>, Java). Техническое образование (информационные технологии...",
+    "requirements": "...и анализ рыночных инцидентов (жалоб), помощь в выявлении и устранении корневых причин. Налаживание процессов совместного тестирования с локальными <highlighttext>разработчиками</highlighttext> приложений.",
+    "id": "128572653"
+  },
+  {
+    "title": "Бэк-энд разработчик/Python developer",
+    "url": "https://hh.ru/vacancy/128616944",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Знание и опыт разработки на стеке не менее 3 лет: <highlighttext>python</highlighttext>, fastapi, flask. Опыт работы с PostgreSQL, Kafka, RabbitMQ, MQTT. ",
+    "requirements": "Разрабатывать современные облачные платформенные решения и софтверные продукты компании: писать чистый и стабильный код сервисов. Проводить рефакторинг устаревшей логики и...",
+    "id": "128616944"
+  },
+  {
+    "title": "Тестировщик",
+    "url": "https://hh.ru/vacancy/128582228",
+    "salary_from": 80000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Владение одним из языков программирования: <highlighttext>Python</highlighttext> (Pytest) или Golang (Testify). Знание инструментов и библиотек для тестирования. Понимание принципов работы NATS...",
+    "requirements": "Тестировать backend-сервисы и микросервисные интеграции. Разрабатывать и поддерживать автотесты (<highlighttext>Python</highlighttext> или Golang). Проводить тестирование REST API и gRPC. ",
+    "id": "128582228"
+  },
+  {
+    "title": "BIM-менеджер",
+    "url": "https://hh.ru/vacancy/128529729",
+    "salary_from": 300000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Навыки работы с Dynamo, понимание принципов автоматизации (желательно знание <highlighttext>Python</highlighttext>). - Наличие успешных кейсов прохождения Госэкспертизы с ЦИМ. - Опыт работы с...",
+    "requirements": "Координация BIM-моделей по разделам, контроль качества и целостности данных. - Сборка проекта в единую модель, анализ и устранение коллизий. - ",
+    "id": "128529729"
+  },
+  {
+    "title": "Ведущий Backend-разработчик",
+    "url": "https://hh.ru/vacancy/128595994",
+    "salary_from": 250000,
+    "salary_to": 350000,
+    "currency": "RUR",
+    "description": "Понимание и практический опыт реализации паттернов для высоконагруженных систем. Опыт настройки продюсеров, консьюмеров, параметры подключения - Kafka. Уверенное владение SQL, GraphQL...",
+    "requirements": "Для внутреннего заказчика в роли ведущего <highlighttext>разработчика</highlighttext> разрабатывать микросервисную телеком платформу. Продукты телеком-платформы имеют микросервисную архитектуру, работают в кластере...",
+    "id": "128595994"
+  },
+  {
+    "title": "Backend-разработчик",
+    "url": "https://hh.ru/vacancy/127924729",
+    "salary_from": 160000,
+    "salary_to": 180000,
+    "currency": "RUR",
+    "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> (2–3 года+). Знание одного из backend‑фреймворков: Django REST Framework / FastAPI / Flask. ",
+    "requirements": "Подготовка и поддержка технической документации по разрабатываемым сервисам. Язык <highlighttext>Python</highlighttext> 3.x. Backend-фреймворки: Django REST Framework, FastAPI, asyncio, aiohttp. ",
+    "id": "127924729"
+  },
+  {
+    "title": "Инженер по тестированию ПО (Middle QA Engineer)",
+    "url": "https://hh.ru/vacancy/128578552",
+    "salary_from": 140000,
+    "salary_to": 170000,
+    "currency": "RUR",
+    "description": "Знание жизненного цикла программного обеспечения и теории тестирования. Отсутствие боязни задавать вопросы <highlighttext>разработчикам</highlighttext>, аналитикам, руководству подразделения. Способность к самостоятельному исследованию...",
+    "requirements": "При желании и наличии знаний/навыков - участие в автоматизации тестирования API (<highlighttext>Python</highlighttext>, есть несколько фреймворков в стадии разработки и наполнения...",
+    "id": "128578552"
+  },
+  {
+    "title": "Младший аналитик",
+    "url": "https://hh.ru/vacancy/128535638",
+    "salary_from": 0,
+    "salary_to": 80000,
+    "currency": "RUR",
+    "description": "...вывод уникальных значений и проч.). Знаешь SQL на уровне базовых запросов. Знаешь основы какого-либо языка программирования (С++/JavaScript/<highlighttext>Python</highlighttext>).",
+    "requirements": "...подразделений по ТЗ. Поддержка конечных пользователей. Помощь в тестировании веб-приложений/функционала в 1С. Помощь в написании ТЗ <highlighttext>разработчикам</highlighttext>.",
+    "id": "128535638"
+  },
+  {
+    "title": "Middle Backend Python программист",
+    "url": "https://hh.ru/vacancy/128450133",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Опыт работы с SSE, streaming. Знание CI/CD практик. Опыт с другими <highlighttext>Python</highlighttext> фреймворками. Личные качества: Самостоятельность в решении задач. ",
+    "requirements": "Разработка и поддержка Web API (REST, WebSocket). Работа с брокерами сообщений (RabbitMQ, Redis). Проактивность в предложении улучшений и оптимизаций.",
+    "id": "128450133"
+  },
+  {
+    "title": "QA Engineer",
+    "url": "https://hh.ru/vacancy/128573007",
+    "salary_from": 90000,
+    "salary_to": 150000,
+    "currency": "RUR",
+    "description": "Желательно (но не обязательно). Навыки написания UI E2E автотестов: <highlighttext>Python</highlighttext> + Selenium + Pytest. Понимание структуры фреймворка для...",
+    "requirements": "Тестировать на dev/stage окружениях, воспроизводить интеграционные ошибки. Взаимодействовать с аналитиком и <highlighttext>разработчиками</highlighttext> по вопросам данных и бизнес-логики. ",
+    "id": "128573007"
+  },
+  {
+    "title": "Python Developer",
+    "url": "https://hh.ru/vacancy/128616945",
+    "salary_from": 50000,
+    "salary_to": 70000,
+    "currency": "RUR",
+    "description": "Принципами интеграции LLM по API. Будет плюсом: Опыт работы с очередями и брокерами сообщений. Опыт работы с arq или celery. ",
+    "requirements": "Ежедневное код-ревью от коллег и советы по улучшению качества кода.",
+    "id": "128616945"
+  },
+  {
+    "title": "Начальник Управления разработки информационных систем",
+    "url": "https://hh.ru/vacancy/128537650",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Высшее профильное образование. Опыт работы в компаниях от 300 человек в финансовой сфере (лизинг - приоритет). Опыт работы в должности начальника...",
+    "requirements": "Аналитическое сопровождение разработки решения (консультация <highlighttext>разработчиков</highlighttext>, администраторов, Service Desk и др. заинтересованных лиц). Внедрение современных инструментов и технологий (CI/CD...",
+    "id": "128537650"
+  },
+  {
+    "title": ".NET-разработчик в банк",
+    "url": "https://hh.ru/vacancy/128587478",
+    "salary_from": 0,
+    "salary_to": 250000,
+    "currency": "RUR",
+    "description": "Будет плюсом: Будет плюсом работы с Kafka. Будет плюсом опыт на <highlighttext>Python</highlighttext>. Компьютер/монитор: можно работать со своего железа, либо...",
+    "requirements": "Команда: Вы будете работать в составе кросс-функциональной команды разработки, тесно взаимодействуя с аналитиками, бэкенд- и фронтенд-<highlighttext>разработчиками</highlighttext>. ",
+    "id": "128587478"
+  },
+  {
+    "title": "Middle backend-разработчик",
+    "url": "https://hh.ru/vacancy/128620212",
+    "salary_from": 150000,
+    "salary_to": 250000,
+    "currency": "RUR",
+    "description": "95% точность данных. Какой опыт для нас важен: - Уверенный опыт с <highlighttext>Python</highlighttext> 3. - Опыт проектирования и поддержки ETL- и ELT...",
+    "requirements": "65 полезных инструментов для селлеров (подбор товара, конкурентный анализ, прогнозирование, продвижение и др.). - Практика написания масштабируемого, читаемого и поддерживаемого кода. - ",
+    "id": "128620212"
+  },
+  {
+    "title": "Python разработчик",
+    "url": "https://hh.ru/vacancy/126621497",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Уверенное знание <highlighttext>Python</highlighttext>. Понимание основ работы сети и Linux: TCP/IP, HTTP, DNS, файловая система.",
+    "requirements": "Разрабатывать на <highlighttext>Python</highlighttext>. Работать с гипервизором / сетями / системами хранения данных. Проектировать программные интерфейсы (API). Разрабатывать архитектуру высоконагруженных масштабируемых сервисов. ",
+    "id": "126621497"
+  },
+  {
+    "title": "Python-разработчик (Middle)",
+    "url": "https://hh.ru/vacancy/128616790",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "<highlighttext>Python</highlighttext> 3.9 - 3.12: Знание языка программирования. Django, Django Rest Framework, FastAPI: Опыт работы, в т.ч. ",
+    "requirements": "Доработка существующих модулей и создание новых с помощью <highlighttext>Python</highlighttext>, Django Rest Framework, FastAPI. Настройка интеграций с внешними поставщиками данных. ",
+    "id": "128616790"
+  },
+  {
+    "title": ".NET-разработчик в банк",
+    "url": "https://hh.ru/vacancy/128587493",
+    "salary_from": 0,
+    "salary_to": 250000,
+    "currency": "RUR",
+    "description": "Будет плюсом: Будет плюсом работы с Kafka. Будет плюсом опыт на <highlighttext>Python</highlighttext>. Компьютер/монитор: можно работать со своего железа, либо...",
+    "requirements": "Команда: Вы будете работать в составе кросс-функциональной команды разработки, тесно взаимодействуя с аналитиками, бэкенд- и фронтенд-<highlighttext>разработчиками</highlighttext>. ",
+    "id": "128587493"
+  },
+  {
+    "title": "Middle Python developer ОФИС/ГИБРИД",
+    "url": "https://hh.ru/vacancy/128611286",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Высокий уровень владения <highlighttext>Python</highlighttext>. Опыт от 3 лет коммерческой разработки в качестве <highlighttext>разработчика</highlighttext> ПО на крупных проектах. Опыт работы с...",
+    "requirements": "Разработка нового функционала и доработка существующего, тестирование и поддержка масштабируемого веб-приложения на <highlighttext>Python</highlighttext>. Участие в проектировании архитектуры приложений и...",
+    "id": "128611286"
+  },
+  {
+    "title": "Системный аналитик",
+    "url": "https://hh.ru/vacancy/128614317",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Навык проведения интервью и опросов технических специалистов (<highlighttext>разработчиков</highlighttext>, архитекторов). Опыт оформления технической документации в Confluence, Notion и пр. сервисы. ",
+    "requirements": "Интервьюировать команды разработки для выяснения зон ответственности каждого сервиса. Фиксировать и актуализировать схемы взаимодействия и вызовов между сервисами, версии API. ",
+    "id": "128614317"
+  },
+  {
+    "title": "Аналитик данных",
+    "url": "https://hh.ru/vacancy/128590301",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Отлично владеет SQL, умеет работать с большими объёмами данных. Использует <highlighttext>Python</highlighttext> (pandas, seaborn и др.). Имеет опыт с Airflow (или...",
+    "requirements": "Участие в развитии аналитической платформы: создание self-service решений, системы детекции аномалий, Data Governance. Разработка управленческой и стратегической отчётности (в...",
+    "id": "128590301"
+  },
+  {
+    "title": "Junior DevOps",
+    "url": "https://hh.ru/vacancy/127537680",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Threat Intelligence – это высоконагруженная система для проактивного анализа киберугроз и предотвращения атак со знанием методов и инструментов атакующих. ",
+    "requirements": "Компания F6 — российский <highlighttext>разработчик</highlighttext> технологий для борьбы с киберпреступлениями, поставщик решений для детектирования и предотвращения кибератак, выявления мошенничества, исследования...",
+    "id": "127537680"
+  },
+  {
+    "title": "Python-разработчик",
+    "url": "https://hh.ru/vacancy/128570228",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Опыт разработки backend-решений от 1 года. Уверенное знание FastAPI и опыт создания REST-сервисов. Знакомство с системами оркестрации (например...",
+    "requirements": "Мы предлагаем тебе уникальную возможность участвовать в создании критически важного компонента музыкального сервиса Звук — системы загрузки и управления музыкальным контентом...",
+    "id": "128570228"
+  },
+  {
+    "title": "Python программист (Middle)",
+    "url": "https://hh.ru/vacancy/128542859",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Уже работал и знаком с особенностями и фишками Postgres, ClickHouse, Kafka. Имеешь опыт работы с FastAPI. Имеешь опыт по реализации...",
+    "requirements": "Работа над системой прогнозирования, аналитики и выполнения расчётов, необходимых для остальных частей системы. Ты столкнешься с магией цифр и методами...",
+    "id": "128542859"
+  },
+  {
+    "title": "Продуктовый аналитик",
+    "url": "https://hh.ru/vacancy/128547089",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Будет плюсом умение строить ETL-конвейеры (Airflow, dbt или аналоги). Опыт работы с BI-инструментами. Знание <highlighttext>Python</highlighttext>. Опыт сбора, валидации...",
+    "requirements": "Кросс-функциональное взаимодействие: работа с менеджерами, <highlighttext>разработчиками</highlighttext> и маркетингом для принятия решений на основе данных. Оптимизация процессов: предложение улучшений в...",
+    "id": "128547089"
+  },
+  {
+    "title": "Data analyst",
+    "url": "https://hh.ru/vacancy/128587121",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Опыт анализа/изменения бизнес процессов. Опыт работы с <highlighttext>Python</highlighttext> в части анализа данных (стандартная библиотека, pandas, numpy и пр.). ",
+    "requirements": "Подготовка структурированных выводов и рекомендаций для команды и заинтересованных сторон. Работа с бизнес заказчиком, дата специалистами, <highlighttext>разработчиками</highlighttext> и менеджерами. ",
+    "id": "128587121"
+  },
+  {
+    "title": "Python Backend Engineer",
+    "url": "https://hh.ru/vacancy/128590866",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Уверенный опыт разработки веб-API на FastAPI или Flask. Понимание асинхронности в <highlighttext>Python</highlighttext>: asyncio, async/await, aiohttp. Опыт работы с...",
+    "requirements": "Разработка backend-сервисов на <highlighttext>Python</highlighttext> (FastAPI / Flask / aiohttp). Проектирование и реализация API для взаимодействия с AI-агентами и внешними системами. ",
+    "id": "128590866"
+  },
+  {
+    "title": "Middle Python/Go разработчик",
+    "url": "https://hh.ru/vacancy/128584175",
+    "salary_from": 0,
+    "salary_to": 200000,
+    "currency": "RUR",
+    "description": "Релевантный опыт backend-<highlighttext>python</highlighttext> <highlighttext>разработчиком</highlighttext> не менее 1,5 лет. Умение работы с системами сбора и хранения логов. ",
+    "requirements": "Написание автоматизации для решения инцидентов в highload проекте. Работа с бекапами. Автоматизация работы отделов. Осуществлять Code-review других <highlighttext>разработчиков</highlighttext>. ",
+    "id": "128584175"
+  },
+  {
+    "title": "Разработчик C#",
+    "url": "https://hh.ru/vacancy/128570182",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Опыт работы с .NET Core / .NET 6+. Знание <highlighttext>Python</highlighttext>. Понимание принципов ООП, SOLID, DDD. Опыт работы с брокерами сообщений...",
+    "requirements": "Разработка сервисов, микросервисов. CRUD операции с данными. Расчетные сервисы с математикой. Отказоустойчивость сервисов. Логирование сервисов. Проектирование архитектуры проекта. ",
+    "id": "128570182"
+  },
+  {
+    "title": "Старший тестировщик моделей машинного обучения",
+    "url": "https://hh.ru/vacancy/128628500",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Опыт написания тестовой документации (тест-кейсы, чек-листы). Опыт разработки автотестов на <highlighttext>Python</highlighttext> от 2 лет (стэк pytest + requests...",
+    "requirements": "Ручное и автотестирование моделей машинного обучения. Разработка автотестов. Поддержание коммуникации с командой и <highlighttext>разработчиками</highlighttext> моделей.",
+    "id": "128628500"
+  },
+  {
+    "title": "Python-разработчик в VK",
+    "url": "https://hh.ru/vacancy/128613459",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Опыт разработки на <highlighttext>Python</highlighttext> и Django от трёх лет. Опыт работы с MySQL. Умение разобраться в чужом коде, новой технологии...",
+    "requirements": "Разрабатываем кабинет и API для интеграции партнёров (внешних и внутренних), чтобы предоставить возможность людям и организациям размещать нашу рекламу на...",
+    "id": "128613459"
+  },
+  {
+    "title": "Backend-developer (Python)",
+    "url": "https://hh.ru/vacancy/127798422",
+    "salary_from": 70000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Уверенные навыки написания кода на <highlighttext>Python</highlighttext>. - Знание REST API и одного из популярных веб-фреймворков (Django, FastAPI). - Опыт работы с...",
+    "requirements": "Удобную систему постановки и контроля задач по Agile/SCRUM.",
+    "id": "127798422"
+  },
+  {
+    "title": "Backend-разработчик (Python)",
+    "url": "https://hh.ru/vacancy/128542267",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "2+ года опыта разработки на <highlighttext>Python</highlighttext>. Уверенное владение <highlighttext>Python</highlighttext> + FastAPI. Опыт использования ORM для взаимодействия с БД, написание...",
+    "requirements": "Разработка нового функционала: чат, бизнес-логика заказов, откликов, подписок. Интеграция с Frontend и микросервисами. Работа с данными в БД (PostgreSQL...",
+    "id": "128542267"
+  },
+  {
+    "title": "Senior Backend Engineer / Старший бэкэнд разработчик",
+    "url": "https://hh.ru/vacancy/128534109",
+    "salary_from": 5000,
+    "salary_to": 12000,
+    "currency": "USD",
+    "description": "7+ years of backend or data engineering experience. Proficiency with <highlighttext>Python</highlighttext>, Node.js, TypeScript, and PostgreSQL. Extensive experience with AWS...",
+    "requirements": "Opportunities to work on cutting-edge technologies and implement innovative solutions. Significant ownership and impact on new product <highlighttext>development</highlighttext>.",
+    "id": "128534109"
+  },
+  {
+    "title": "Junior Backend разработчик",
+    "url": "https://hh.ru/vacancy/128373566",
+    "salary_from": 80000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Базовые знания <highlighttext>Python</highlighttext> (или другого нашего backend-языка, например, Java/Go/PHP — укажите актуальный) и понимание основ ООП. ",
+    "requirements": "Комплексная разработка бэкенд-логики: от создания отдельных API-эндпоинтов и сервисов до интеграции с базами данных, внешними API и микросервисной...",
+    "id": "128373566"
+  },
+  {
+    "title": "Python-разработчик",
+    "url": "https://hh.ru/vacancy/128465804",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Минимум 5 лет профессиональной разработки на <highlighttext>Python</highlighttext>. Опыт работы с распределёнными системами. Глубокое понимание принципов ООП, SOLID и шаблонов проектирования. ",
+    "requirements": "Развивать API управления параметрами клиентских услуг. Разрабатывать механизмы управления CDN-нодами в облаке. Спроектировать и реализовать межсервисное взаимодействие на базе...",
+    "id": "128465804"
+  },
+  {
+    "title": "Backend-разработчик (Python)",
+    "url": "https://hh.ru/vacancy/128468781",
+    "salary_from": 150000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 3 лет. Уверенное владение FastAPI и/или aiohttp, знание асинхронного программирования. Понимание клиент-серверной...",
+    "requirements": "Разработка и поддержка серверной части системы (обработка видеопотока). Построение REST API и WebSocket потоков для веб-интерфейса. Выбор, обучение и...",
+    "id": "128468781"
+  },
+  {
+    "title": "Middle backend-разработчик",
+    "url": "https://hh.ru/vacancy/128579488",
+    "salary_from": 150000,
+    "salary_to": 250000,
+    "currency": "RUR",
+    "description": "Уверенный опыт с <highlighttext>Python</highlighttext> 3, Django, DRF. Опыт написания REST API. Владение Django ORM / SQLAlchemy / чистым SQL. Уверенная работа с...",
+    "requirements": "100 000 зарегистрированных пользователей. 65 полезных инструментов для селлеров (подбор товара, конкурентный анализ, прогнозирование, продвижение и др.). 95% точность данных. ",
+    "id": "128579488"
+  },
+  {
+    "title": "DevOps-инженер в команду Platform",
+    "url": "https://hh.ru/vacancy/128624134",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "знаете системы управления конфигурацией — Puppet, Chef, Ansible или Salt. - имеете опыт программирования на <highlighttext>Python</highlighttext>, Ruby, Golang или C.",
+    "requirements": "управлять инцидентами, связанными с работой инфраструктуры. - взаимодействовать с техническими командами (сетевые инженеры, <highlighttext>разработчики</highlighttext> и др.). - осуществлять резервное копирование, реализовывать отказоустойчивые...",
+    "id": "128624134"
+  },
+  {
+    "title": "Python Developer (Telegram)",
+    "url": "https://hh.ru/vacancy/128131321",
+    "salary_from": 70000,
+    "salary_to": 100000,
+    "currency": "RUR",
+    "description": "Опыт работы с Pyrogram, Telethon. Обязательно опыт Bot Telegram API и User Telegram API. Опыт организации оплат через Телеграм(Ton...",
+    "requirements": "Выполнение задач, поставленных Product Owner, в рамках развития Телеграмм бота, а также других программных продуктов ТутГруз. Разработка и внедрение новых...",
+    "id": "128131321"
+  },
+  {
+    "title": "ML/CV специалист (нейросети, компьютерное зрение, распознавание планов JPG → JSON)",
+    "url": "https://hh.ru/vacancy/128117180",
+    "salary_from": 200000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Уверенный <highlighttext>Python</highlighttext>. Опыт работы с компьютерным зрением (CV) и машинным обучением (ML). Опыт применения: OpenCV, PyTorch / TensorFlow, моделей для сегментации...",
+    "requirements": "...и обучать модели (любые: YOLO, UNet, SAM, FasterRCNN — что удобно). Работать в связке с 3D-<highlighttext>разработчиком</highlighttext> и fullstack-<highlighttext>разработчиком</highlighttext>.",
+    "id": "128117180"
+  },
+  {
+    "title": "Backend-разработчик (Python, Django, FastAPI)",
+    "url": "https://hh.ru/vacancy/128275826",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Опыт работы с FastAPI. Будет плюсом SQLAlchemy. Опыт работы с SQL и NoSQL БД, брокерами очередей. Будет плюсом опыт работы...",
+    "requirements": "Писать чистый, понятный и поддерживаемый код, следуя передовым практикам разработки. Коммуницировать с командой и специалистами из смежных отделов (PM, QA...",
+    "id": "128275826"
+  },
+  {
+    "title": "Backend-разработчик (FastAPI + PostgreSQL + микросервисы)",
+    "url": "https://hh.ru/vacancy/128441250",
+    "salary_from": 70000,
+    "salary_to": 90000,
+    "currency": "RUR",
+    "description": "Опыт коммерческой разработки на <highlighttext>Python</highlighttext> от 2–3 лет. Уверенное владение FastAPI и понимание принципов асинхронного программирования. Опыт работы с...",
+    "requirements": "Разработка и поддержка серверной части продукта на FastAPI. Проектирование и реализация микросервисной архитектуры. Интеграция сервисов между собой и с внешними...",
+    "id": "128441250"
+  },
+  {
+    "title": "Python-разработчик",
+    "url": "https://hh.ru/vacancy/127577863",
+    "salary_from": 230000,
+    "salary_to": 340000,
+    "currency": "RUR",
+    "description": "Уверенное владение <highlighttext>Python</highlighttext> 3.8+. Опыт работы с CУБД (MySQL\\Postgres\\Mongo). Опыт работы с Redis. Опыт использования очередей...",
+    "requirements": "Разработка асинхронной микросервисной архитектуры на FastAPI. Высокие требования к отказоустойчивости платформы. Тесное взаимодействие с командами тестирования и аналитики.",
+    "id": "127577863"
+  },
+  {
+    "title": "Junior DevOps engineer",
+    "url": "https://hh.ru/vacancy/128531272",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Bash для автоматизации, чтение/правка сложных скриптов (знание языков <highlighttext>Python</highlighttext>/Go будет плюсом). Контейнеры: сборка и оптимизация Dockerfile, понимание работы...",
+    "requirements": "Поддержка и развитие CI/CD на GitLab CI: сборка, деплой, артефакты, переменные, поддержка существующих пайплайнов. Контейнеризация сервисов: Docker, оптимизация Dockerfile...",
+    "id": "128531272"
+  },
+  {
+    "title": "Junior System Analyst/Cистемный аналитик",
+    "url": "https://hh.ru/vacancy/128373161",
+    "salary_from": 90000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Базовые знания <highlighttext>Python</highlighttext> (pandas) для автоматизации рутинного анализа данных. Знакомство с процессами гибкой разработки (Scrum/Kanban) и инструментами (Jira, Confluence). ",
+    "requirements": "Анализ данных и процессов: Собирать, структурировать и анализировать информацию из различных источников (логи, документы, интервью) для построения ясной картины бизнес...",
+    "id": "128373161"
+  },
+  {
+    "title": "Специалист по тестированию (Senior QA)",
+    "url": "https://hh.ru/vacancy/128395046",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Умение разрабатывать надёжные и поддерживаемые автотесты для UI и API на одном или нескольких языках: <highlighttext>Python</highlighttext>, JavaScript/TypeScript, Java. ",
+    "requirements": "Подготовка технической документации по автотестам и результатам прогонов. Взаимодействие с <highlighttext>разработчиками</highlighttext> и аналитиками для стабилизации релизов и повышения качества продукта.",
+    "id": "128395046"
+  },
+  {
+    "title": "Middle QA-инженер / Тестировщик",
+    "url": "https://hh.ru/vacancy/127718739",
+    "salary_from": 110000,
+    "salary_to": 0,
+    "currency": "RUR",
+    "description": "Опыт с Charles/Fiddler. Тестирование мобильных приложений. Знание CI/CD (GitLab CI/CD). Автотесты 1+ год (<highlighttext>Python</highlighttext>/JavaScript). ",
+    "requirements": "...с багами: локализация, документирование, трекинг в YouTrack. API-тестирование: ручное и автоматизированное (Postman, Swagger). Командная работа: плотное взаимодействие с <highlighttext>разработчиками</highlighttext>.",
+    "id": "127718739"
+  },
+  {
+    "title": "Разработчик партнер в стартап",
+    "url": "https://hh.ru/vacancy/128542991",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Уверенно пишешь на одном из распространённых языков (JS/TS, <highlighttext>Python</highlighttext>, PHP, Go – не критично, главное, чтобы мог(ла) быстро разбираться). ",
+    "requirements": "Часть задач можно делать no-code, но нужны вещи, которые без нормального <highlighttext>разработчика</highlighttext> просто не полетят: сложные интеграции, бэкенд-логика...",
+    "id": "128542991"
+  },
+  {
+    "title": "Инженер-тестировщик",
+    "url": "https://hh.ru/vacancy/80675242",
+    "salary_from": 0,
+    "salary_to": 0,
+    "currency": "Не указана",
+    "description": "Имеете опыт промышленного тестирования от 1 года. Опыт написания скриптов на Bash и <highlighttext>Python</highlighttext>. Опыт написания тестовой документации (тест-стратегий...",
+    "requirements": "Разрабатывать и выполнять автоматические тесты на <highlighttext>Python</highlighttext>. Писать тестовую документацию (чек-листы, тест-кейсы, баг-репорты). Моделировать ошибки на стенде...",
+    "id": "80675242"
+  }
+]
